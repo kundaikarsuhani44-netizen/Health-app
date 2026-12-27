@@ -1,0 +1,81 @@
+/* Kokum, turmeric, steel. Baloo 2 and Mukta are both Indian faces with Devanagari. */
+:root{color-scheme:light dark;
+  --kokum:#7a1240;--kokum-deep:#5b0b2f;--turmeric:#f2b01e;--steel:#dfe5e8;
+  --bg:light-dark(#fff,#1d0a14);--panel:light-dark(#f8eaf0,#33121f);--ink:light-dark(#2a0d1a,#fbeaf1);
+  --soft:light-dark(#6d4a59,#cfa9b9);--line:light-dark(#d9b9c7,#5f3044);--link:light-dark(#7a1240,#ffb3cf)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 Mukta,"Noto Sans Devanagari",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.brand{font-family:"Baloo 2",Mukta,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,6.5vw,50px);font-weight:700}h2{font-size:25px;font-weight:700}h3{font-size:19px;font-weight:600}
+p{margin:0;max-width:62ch}
+button,textarea,input{font:inherit;color:inherit}
+button{cursor:pointer;min-height:44px;border-radius:10px;border:0;padding:8px 18px;font-weight:700}
+button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid var(--turmeric);outline-offset:2px}
+.primary{background:var(--turmeric);color:#2a0d1a}
+.plain{background:transparent;border:1.5px solid var(--line)}
+.textbtn{background:none;padding:6px 2px;color:var(--link);text-decoration:underline;text-underline-offset:3px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.wrap{max-width:1080px;margin-inline:auto;padding-inline:20px}
+.boot{padding:80px 20px}
+
+.top{background:var(--kokum);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px max(20px,calc((100vw - 1080px)/2 + 20px))}
+.brand{font-size:27px}
+nav{display:flex}
+nav button{background:none;padding:8px 12px;font-weight:500;border-radius:0;border-bottom:3px solid transparent}
+nav button[aria-current=page]{border-color:var(--turmeric);font-weight:700}
+
+.hero{background:var(--kokum);color:#fff}
+.hero .wrap{display:grid;gap:20px 48px;padding-block:22px 34px;align-items:center}
+.hero p{color:#f7d9e5}
+.hero .when{font-size:18px;margin-bottom:6px;color:#fff}
+.hero .txt{display:grid;gap:12px;justify-items:start}
+.hero .txt .when{margin:0}
+.thali{display:block;width:min(100%,430px);margin-inline:auto;height:auto}
+@media(min-width:760px){.hero .wrap{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);padding-block:36px 48px}}
+
+.say{padding-block:28px 12px;display:grid;gap:14px}
+textarea{width:100%;min-height:112px;padding:14px;border-radius:12px;border:2px solid var(--line);background:var(--bg);resize:vertical;font-size:18px}
+.hero textarea{background:#fff;color:#2a0d1a;border-color:#fff}
+.hero .plain{border-color:#c77d9c;color:#fff}
+.hero .samples{display:grid;gap:8px;width:100%}
+.hero .samples button{text-align:start;font-weight:500;background:var(--kokum-deep);color:#fff;line-height:1.35}
+.push{margin-inline-start:auto}
+.photo{display:flex;gap:10px;align-items:center}.photo img{height:64px;border-radius:8px}
+.note{color:var(--soft);font-size:15px}.hero .note{color:#f7d9e5}
+.listening{background:var(--turmeric)!important;color:#2a0d1a!important}
+
+.answer{background:var(--panel);margin-block:16px 28px;padding:24px 0}
+.answer .wrap{display:grid;gap:14px}
+.answer .reply{font-size:21px;line-height:1.4;font-weight:500}
+.moved{border-top:1.5px solid var(--line);padding-top:12px;display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center;justify-content:space-between}
+.heard{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0;padding:0;list-style:none}
+.heard b{font-weight:700}
+
+.form{display:grid;gap:16px;max-width:640px;padding-block:30px}
+.form label{display:grid;gap:4px;font-weight:700}
+input{min-height:46px;border:2px solid var(--line);border-radius:10px;background:var(--bg);padding:8px 12px;font-weight:400;width:100%}
+
+.page{padding-block:30px;display:grid;gap:26px}
+.bowls{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:14px 8px;max-width:640px;margin:0;padding:0;list-style:none;text-align:center;font-size:14px}
+.bowls svg{width:min(100%,58px);display:block;margin-inline:auto}
+.log{list-style:none;margin:0;padding:0;max-width:760px}
+.log li{padding:12px 0;border-top:1.5px solid var(--line);display:grid;grid-template-columns:92px minmax(0,1fr);gap:4px 14px}
+.log time{color:var(--soft)}
+.two{display:grid;gap:30px 56px}@media(min-width:760px){.two{grid-template-columns:1fr 1fr}}
+.qs{list-style:none;margin:0;padding:0}.qs li{display:flex;gap:10px;justify-content:space-between;align-items:center;border-top:1.5px solid var(--line);padding:8px 0}
+.qs .urgent{font-weight:700}
+.big{font-family:"Baloo 2";font-size:44px;font-weight:700;line-height:1}
+
+footer{border-top:1.5px solid var(--line);padding:22px max(20px,calc((100vw - 1080px)/2 + 20px)) 40px;display:grid;gap:8px;font-size:15px;color:var(--soft)}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700;color:var(--link)}
+details p{margin-bottom:10px}
+
+#alert{position:fixed;inset:0;background:#a3121b;color:#fff;display:grid;place-content:center;gap:18px;padding:24px;z-index:9;overflow:auto}
+#alert p{font-size:20px}
+#alert a{display:inline-flex;align-items:center;min-height:56px;padding:0 28px;border-radius:12px;background:#fff;color:#8a0d15;font-weight:700;font-size:24px;text-decoration:none}
+#alert .plain{border-color:#fff}
+@media print{.top,footer details,.noprint,#mode{display:none!important}body{font-size:13pt}}
+@media (prefers-reduced-motion:no-preference){.thali .food{transition:transform .7s cubic-bezier(.3,1.3,.5,1);transform-box:fill-box;transform-origin:center}}
