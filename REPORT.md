@@ -17,8 +17,9 @@
 | Person (no real names) | App and how long | Why they stopped |
 |---|---|---|
 | Woman, 50, family member | A yoga app (name not remembered), a few days | She learnt the poses and could do them without the app |
+| Woman, 20, friend | A diet app (name and length of use not noted) | She followed the diet, then stopped using the app |
 
-**Limit:** the brief asked for three conversations, and I completed one. The ranking below rests mainly on the reviews and the published study.
+**Limit:** the brief asked for three conversations, and I completed two. The ranking below rests mainly on the reviews and the published study.
 
 **My three most important reasons, ranked:**
 
@@ -28,7 +29,7 @@
 
 **Why "app is broken" is not in my three:** it came up as often as money (10 of 40). But faults can be repaired, while the other reasons come from how the product is designed.
 
-**Not everyone who stops is unhappy.** The 50-year-old I spoke to left because she had learnt what she needed. The same study lists reaching a goal as a reason people leave [1].
+**Not everyone who stops is unhappy.** Neither person I spoke to complained about her app. The 50-year-old left because she had learnt what she needed, and the 20-year-old stopped after following the diet. The same study lists reaching a goal as a reason people leave [1].
 
 **The class guesses:** H1 (too complex) and H2 (too expensive) are supported. H3 (too many ads) appears in a few reviews. H4 (too wordy) did not appear. No review complained about regional food, so D11 is still a guess.
 
