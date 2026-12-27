@@ -16,11 +16,11 @@
 | Does not fit me | 3 | 0 | 3 |
 | Poor coaching or support | 3 | 0 | 3 |
 
-> TO DO: talk to three people who quit a health app and fill this in. Then check whether the ranking below still holds.
+> TO DO: talk to two more people who quit a health app and fill this in. Then check whether the ranking below still holds.
 
 | Person (no real names) | App and how long | Why they stopped |
 |---|---|---|
-| TO DO | | |
+| Woman, 50, family member | A yoga app (name not remembered), a few days | She learnt the poses and could do them without the app |
 | TO DO | | |
 | TO DO | | |
 
@@ -31,6 +31,8 @@
 3. **It does not fit the person.** Only 3 of 40 reviews, but they describe generic advice and AI that does not adapt. The study also names lack of personalisation [1].
 
 **Why "app is broken" is not in my three:** it came up as often as money (10 of 40). But faults can be repaired, while the other reasons come from how the product is designed.
+
+**Not everyone who stops is unhappy.** The 50-year-old I spoke to left because she had learnt what she needed. The same study lists reaching a goal as a reason people leave [1].
 
 **The class guesses:** H1 (too complex) and H2 (too expensive) are supported. H3 (too many ads) appears in a few reviews. H4 (too wordy) did not appear. No review complained about regional food, so D11 is still a guess.
 
