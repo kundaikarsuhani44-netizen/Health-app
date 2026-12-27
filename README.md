@@ -5,7 +5,7 @@
 > **For a home cook in Goa whose doctor says her sugar is borderline: Thoda gives her one small food change at a time, and adjusts it from whatever she tells it, until her next test.**
 
 - **Live app:** https://kundaikarsuhani44-netizen.github.io/Health-app/
-- **Report:** [REPORT.md](REPORT.md)
+- **Report:** [REPORT.pdf](REPORT.pdf) (same text in [REPORT.md](REPORT.md))
 
 Student project. Use made-up data only. Not medical advice.
 
