@@ -19,6 +19,7 @@ function hear(t) {
   const out = [];
   for (const part of t.split(/[,.;\n]|\baur\b|\band\b|\bthen\b|\bphir\b|\bbut\b|\blekin\b/)) {
     for (const [name, re] of SLOTS) if (re.test(part)) when = name;
+    if (/\b(doctor|borderline|test|report)\b/.test(part)) continue; // about the diagnosis, not a meal
     const foods = [...new Set(part.match(FOOD) || [])];
     if (foods.length) {
       const what = part.replace(/\b(aaj|today|i had|i ate|maine|ate|had|khaya|khayi|piya|for|me|mein|ko|at|breakfast|nashta|lunch|dinner|subah|shaam|sham|raat|dopahar|morning|evening|night|afternoon)\b/g, ' ').replace(/\s+/g, ' ').trim();

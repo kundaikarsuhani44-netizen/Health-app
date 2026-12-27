@@ -2,17 +2,39 @@
 
 **Suhani Madhu Kundaikar · Roll No. PGDM-AI-25-13**
 
-> DRAFT. Anything marked TO DO needs your own work: real reviews, real people, your own judgement. Rewrite the rest in your words, and delete lines starting with `>`.
+> DRAFT. Anything marked TO DO needs your own work: real people and your own judgement. Read docs/reviews.md yourself and check the themes. Rewrite the rest in your words, and delete lines starting with `>`.
 
 ## Q1. Why do health apps fail?
 
-> TO DO: read 30 low-rated reviews across two or three apps and talk to three people who quit. The ranking below is a starting guess from published sources. Change it if your evidence disagrees.
+**Evidence:** 40 one-star Google Play reviews, 20 each for HealthifyMe and MyFitnessPal ([full list](docs/reviews.md)) [3][4], and published research [1].
 
-1. **Logging is work.** A review of 18 studies lists burdensome data entry among the reasons people leave [1]. TO DO: reviews and quotes.
-2. **The app does not fit the person.** The same review names lack of personalisation [1]. TO DO: check whether Goan or regional food comes up.
-3. **A bad day ends it.** The review names fading motivation [1]. TO DO: ask your three people what happened the week they stopped.
+| Theme | HealthifyMe | MyFitnessPal | Total |
+|---|---|---|---|
+| Logging is work | 2 | 12 | 14 |
+| Pushed to pay | 6 | 4 | 10 |
+| App is broken | 6 | 4 | 10 |
+| Does not fit me | 3 | 0 | 3 |
+| Poor coaching or support | 3 | 0 | 3 |
 
-In that review, a median of about 70% of users had stopped within 100 days [1].
+> TO DO: talk to three people who quit a health app and fill this in. Then check whether the ranking below still holds.
+
+| Person (no real names) | App and how long | Why they stopped |
+|---|---|---|
+| TO DO | | |
+| TO DO | | |
+| TO DO | | |
+
+**My three most important reasons, ranked:**
+
+1. **Logging is work.** The largest theme: 14 of 40 reviews. People describe extra taps, hidden food lists and failed photo logging. One was uninstalling because logging took longer than eating. A review of 18 studies also lists burdensome data entry [1].
+2. **The app wants money before it earns trust.** 10 of 40 reviews, about sales pressure, unclear refunds and free features moved behind payment. The same study lists hidden costs [1].
+3. **It does not fit the person.** Only 3 of 40 reviews, but they describe generic advice and AI that does not adapt. The study also names lack of personalisation [1].
+
+**Why "app is broken" is not in my three:** it came up as often as money (10 of 40). But faults can be repaired, while the other reasons come from how the product is designed.
+
+**The class guesses:** H1 (too complex) and H2 (too expensive) are supported. H3 (too many ads) appears in a few reviews. H4 (too wordy) did not appear. No review complained about regional food, so D11 is still a guess.
+
+In the published review, a median of about 70% of users had stopped within 100 days [1].
 
 ## Q2. Who exactly is your customer?
 
@@ -22,7 +44,7 @@ In that review, a median of about 70% of users had stopped within 100 days [1].
 
 **Rejected:** (1) Young gym-goers aged 18–25: many apps already serve them, and they switch easily. (2) Adults over 60 already on sugar medicine: food changes there carry real risk without a doctor.
 
-**How this follows from Q1:** she types least, is served worst by standard food lists, and has a date that gives her a reason to continue. Goa also had the highest diabetes prevalence of any state in the ICMR-INDIAB study, 26.4% [2].
+**How this follows from Q1:** she has the least patience for logging, will not pay before seeing a result, and needs advice that fits a family kitchen. Her test date gives her a reason to continue. Goa also had the highest diabetes prevalence of any state in the ICMR-INDIAB study, 26.4% [2].
 
 ## Q3. What does AI do in my app that ordinary software could not?
 
@@ -85,7 +107,13 @@ It reads one messy message in mixed Hindi, Konkani and English, works out what s
 
 **A normal day:** she opens it, sees one change, and sends one line or taps one button. It answers in two sentences.
 
-> TO DO: add screenshots.
+| Start | Her one change | A normal day |
+|---|---|---|
+| ![Start screen](docs/screens/1-start.jpg) | ![The one change on a thali](docs/screens/2-one-change.jpg) | ![The app makes the plan easier after a tiring day](docs/screens/3-normal-day.jpg) |
+
+These show demo mode.
+
+> TO DO: add screenshots of the live AI once it is switched on.
 
 **My three hardest calls**
 
@@ -101,6 +129,8 @@ It reads one messy message in mixed Hindi, Konkani and English, works out what s
 
 1. Kidman PG, Curtis RG, Watson A, Maher CA. When and Why Adults Abandon Lifestyle Behavior and Mental Health Mobile Apps: Scoping Review. J Med Internet Res 2024;26:e56897. https://www.jmir.org/2024/1/e56897
 2. Mohan V, Anjana RM, Tandon N. Lessons learnt from the ICMR–INDIAB study. Natl Med J India 2023;36:137–9. https://nmji.in/lessons-learnt-from-the-icmrindiab-study
+3. HealthifyMe reviews, Google Play. https://play.google.com/store/apps/details?id=com.healthifyme.basic (accessed 27 December 2026)
+4. MyFitnessPal reviews, Google Play. https://play.google.com/store/apps/details?id=com.myfitnesspal.android (accessed 27 December 2026)
 
 ---
 
@@ -116,5 +146,5 @@ It reads one messy message in mixed Hindi, Konkani and English, works out what s
 
 | Tool used | What it was used for | How I checked its output |
 |---|---|---|
-| Claude | Chose the concept and customer, wrote the app code and tests, and drafted this report | TO DO |
+| Claude | Chose the concept and customer, wrote the app code and tests, collected and sorted the 40 app reviews, took the screenshots, and drafted this report | TO DO |
 | Google Gemini API | Runs inside the app as the agent | TO DO: live test table |
