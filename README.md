@@ -1,10 +1,10 @@
 # Thoda
 
-**[Your full name]** · Roll No. **[roll number]** · MAI-594 Introduction to Vibe Coding · AY 2026–27
+**Suhani Madhu Kundaikar** · Roll No. **PGDM-AI-25-13** · MAI-594 Introduction to Vibe Coding · AY 2026–27
 
 > **For a home cook in Goa whose doctor says her sugar is borderline: Thoda gives her one small food change at a time, and adjusts it from whatever she tells it, until her next test.**
 
-- **Live app:** [https://…]
+- **Live app:** https://kundaikarsuhani44-netizen.github.io/Health-app/
 - **Report:** [REPORT.md](REPORT.md)
 
 Student project. Use made-up data only. Not medical advice.

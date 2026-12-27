@@ -1,6 +1,6 @@
 # Report: Thoda
 
-**[Your full name] · Roll No. [roll number]**
+**Suhani Madhu Kundaikar · Roll No. PGDM-AI-25-13**
 
 > DRAFT. Anything marked TO DO needs your own work: real reviews, real people, your own judgement. Rewrite the rest in your words, and delete lines starting with `>`.
 
