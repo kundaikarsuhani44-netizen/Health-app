@@ -139,11 +139,13 @@ I have not yet tested the app with a person from my target group, so I have no u
 2. I have not submitted this work, in whole or in part, for assessment in any other course.
 3. I have used generative AI tools only as permitted by the project brief, and I have disclosed that use below.
 
-**Name:** [ ] · **Roll No.:** [ ] · **Date:** [ ]
+**Name:** Suhani Madhu Kundaikar · **Roll No.:** PGDM-AI-25-13
+
+**Signature:** ______________________ · **Date:** ______________
 
 **AI-use disclosure**
 
 | Tool used | What it was used for | How I checked its output |
 |---|---|---|
-| Claude | Chose the concept and customer, wrote the app code and tests, collected and sorted the 40 app reviews, took the screenshots, and drafted this report | [to fill in] |
+| Claude | Chose the concept and customer, wrote the app code and tests, collected and sorted the 40 app reviews, took the screenshots, and drafted this report | 14 test messages and 7 safety checks were run on the app (results in Q3) |
 | Google Gemini API | Built into the app as the agent, not yet switched on | Not tested live |
